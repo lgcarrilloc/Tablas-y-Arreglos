@@ -33,7 +33,7 @@ function mostrarImagen(idComponente,rutaImagen){
     componente.src = rutaImagen;
 }
 
-function generarNumeroAleatorio(){
+function generarAleatorio(){
     let numero = Math.random() * 100;
     numero = Math.floor(numero) + 1;
     return numero;
